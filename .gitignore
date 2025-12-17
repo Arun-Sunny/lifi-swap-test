@@ -1,0 +1,41 @@
+# Node / npm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Build / test outputs
+dist/
+build/
+coverage/
+.nyc_output/
+
+# Hardhat / Foundry (in case contracts/ uses them)
+artifacts/
+cache/
+out/
+broadcast/
+typechain*/
+
+# Logs & OS/editor noise
+*.log
+*.swp
+*.swo
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local scratch / generated outputs in this repo
+scratch.txt
+todo.txt
+castoutput.txt
+quote.json
+

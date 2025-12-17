@@ -1,0 +1,13 @@
+{
+  "name": "lifi-swap-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "swap": "node swap.js",
+    "check-tx": "node check-tx.js"
+  },
+  "dependencies": {
+    "ethers": "^6.9.0"
+  }
+}
+
